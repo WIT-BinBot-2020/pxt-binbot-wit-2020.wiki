@@ -2,4 +2,4 @@
 
 ### RTFM:
 
-- [Format and Mount drive onto Robotino](/format_mount_drive) 
+- [Format and Mount drive onto Robotino](https://github.com/WIT-BinBot-2020/pxt-binbot-wit-2020/wiki/Format-And-Mount-Drive-onto-Robotino) 
