@@ -18,4 +18,11 @@ create database databaseName
 #### Measurements
 A measurement is similar to a collection in Mongo or a table in SQL. New measurements will be creating automatically when data to that measurement is added. 
 
+##### List of Measurements
+
+| Measurement Name | Description  | Fields |
+|---|---|----|
+| systemUsage | Measurement to record system metrics. | Ram%, Cpu%, Disk% |
+
+
   
