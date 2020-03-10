@@ -22,7 +22,21 @@ A measurement is similar to a collection in Mongo or a table in SQL. New measure
 
 | Measurement Name | Description  | Fields |
 |---|---|----|
-| systemUsage | Measurement to record system metrics. | Ram%, Cpu%, Disk% |
+| piSystemUsage | Measurement to record system metrics of the raspberry PI. | Ram%, Cpu%, Disk% |
+| botSystemUsage | Measurement to record system metrics of the BinBot. | Ram%, Cpu%, Disk% |
+| objDetect | Measurement to record object detection metrics from the BinBots camera. | |
+| faceDetect | Measurement to record face detection metrics from the BinBots camera. | |
+| soundDetect | Measurement to record sound detection metrics from the BinBots mic array. | |
+| mouthPos | Measurement to record BinBot servo metrics. | |
+| playedSounds | Measurement to record of the sounds played by the BinBot. | |
+| batLevel | Measurement to record the BinBots battery level. | |
+| garLevel | Measurement to record the BinBots garbagelevel. | |
+
+
+
+
+
+
 
 
   
